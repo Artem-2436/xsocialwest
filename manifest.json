@@ -1,28 +1,23 @@
 
 {
-  "id": "./",
-  "name": "Xsocial — Vinget",
+  "name": "Xsocial",
   "short_name": "Xsocial",
-  "description": "Мессенджер экосистемы Vinget",
-  "lang": "ru",
-  "start_url": "./",
+  "description": "социальная сеть",
+  "start_url": "https://artem-2436.github.io/xsocialwest",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#090B12",
-  "theme_color": "#090B12",
+  "background_color": "#ffffff",
+  "theme_color": "#2196f3",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+  {
+    "src": "./icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  },
+  {
+    "src": "./icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
   ]
 }
