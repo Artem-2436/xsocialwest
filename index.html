@@ -696,7 +696,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 <meta name="theme-color" content="#090B12">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Xsocial">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
   
 <div id="app">
 
@@ -1852,7 +1852,7 @@ init();
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js", {
+    navigator.serviceWorker.register("./serwice-worker.js", {
       scope: "./"
     }).then(registration => {
       console.log("Xsocial PWA готова", registration.scope);
