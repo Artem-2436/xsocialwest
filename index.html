@@ -690,6 +690,17 @@ button:disabled{opacity:.45;cursor:not-allowed}
 </head>
 
 <body>
+  
+<link rel="manifest" href="/manifest.json">
+
+<meta name="theme-color" content="#090B12">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Xsocial">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+  
 <div id="app">
 
 <!-- ГЛАВНЫЙ ЭКРАН -->
@@ -1839,5 +1850,16 @@ async function saveChatEdit(){
 
 init();
 </script>
+  
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js")
+      .then(() => console.log("Xsocial PWA подключена"))
+      .catch(error => console.error("PWA error:", error));
+  });
+}
+</script>
+  
 </body>
 </html>
