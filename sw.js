@@ -1,4 +1,4 @@
-const CACHE_NAME = "nexus-cache-v";
+const CACHE_NAME = "nexus-cache-1";
 const ASSETS = ["./","./index.html","./demo-icon-512.png","./demo-banner-og.png","./manifest.json"];
 
 self.addEventListener("install", (event) => {
